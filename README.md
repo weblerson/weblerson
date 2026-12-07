@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:00bfbf&height=170&section=header&text=William%20Silva&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Systems%2C%20Backend%20%26%20Embedded&descSize=16&descAlignY=58" alt="William Silva Header" />
+  <img width="100%" src="./assets/header.svg" alt="William Silva Header" />
 </div>
 
 <div align="center">
@@ -45,5 +45,5 @@ CAD desktop nativo e multiplataforma para modelagem de crochê 3D com **simulaç
 Plataforma embarcada de comunicação veículo-a-veículo em tempo real sem dependência de nuvem ou rede celular. Integra PCB própria em KiCad, firmware ESP32 com detecção de frenagem (`MPU6050`) e *ranging* intercambiável (GPS → UWB), além de monitor radar 360° em terminal escrito em Go.
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00bfbf,100:0f172a&height=100&section=footer" alt="William Silva Footer" />
+  <img width="100%" src="./assets/footer.svg" alt="William Silva Footer" />
 </div>

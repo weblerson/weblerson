@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 100" width="100%" role="img" aria-label="William Silva Footer">
+  <defs>
+    <linearGradient id="footer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00bfbf" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#footer-grad)" d="M0,34 C140,8 290,54 427,28 C570,2 720,48 854,20 L854,100 L0,100 Z" />
+</svg>
