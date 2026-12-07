@@ -6,7 +6,9 @@
   <a href="https://www.linkedin.com/in/williamyrl">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Eldorado-Instituto%20de%20Pesquisas-2563eb?style=for-the-badge&labelColor=06b6d4&logo=briefcase&logoColor=white" alt="Instituto de Pesquisas Eldorado" />
+  <a href="https://www.eldorado.org.br/">
+    <img src="https://img.shields.io/badge/Eldorado-Instituto%20de%20Pesquisas-f59b27?style=for-the-badge&labelColor=3e3e3d" alt="Instituto de Pesquisas Eldorado" />
+  </a>
   <img src="https://img.shields.io/badge/Manaus%2C%20AM-Brasil-10b981?style=for-the-badge&labelColor=059669&logo=googlemaps&logoColor=white" alt="Manaus, AM" />
 </div>
 
