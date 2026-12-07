@@ -12,14 +12,21 @@
   <img src="https://img.shields.io/badge/Manaus%2C%20AM-Brasil-10b981?style=for-the-badge&labelColor=059669&logo=googlemaps&logoColor=white" alt="Manaus, AM" />
 </div>
 
-<p align="center">
-  Desenvolvedor de Software no <strong>Instituto de Pesquisas Eldorado</strong>.<br />
-  Construo software de ponta a ponta — de aplicações nativas em <strong>Rust</strong> e firmware embarcado a APIs distribuídas e pipelines de IA.
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/bio-light.svg" />
+    <img width="100%" alt="Desenvolvedor de Software no Instituto de Pesquisas Eldorado. Construo software de ponta a ponta — de sistemas nativos em Rust e firmware embarcado a APIs e IA." src="./assets/bio-light.svg" />
+  </picture>
+</div>
 
----
+<br />
 
-## Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/heading-stack-light.svg" />
+  <img width="100%" alt="// Tech Stack" src="./assets/heading-stack-light.svg" />
+</picture>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,go,java,python,cpp,c,bevy,spring,fastapi,flask,django,angular,vue,tailwind,postgres,redis,docker,nginx,linux&perline=10" alt="Tech Stack" />
@@ -32,9 +39,11 @@
 | **Frontend & Mobile** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
 | **Dados, IA & Infra** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) `Google ADK` `RAGFlow` |
 
----
-
-## Em Destaque
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-projects-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/heading-projects-light.svg" />
+  <img width="100%" alt="// Em Destaque" src="./assets/heading-projects-light.svg" />
+</picture>
 
 ### Amigurumi Studio `Privado`
 > ![Rust](https://img.shields.io/badge/Rust-E43717?style=flat-square&logo=rust&logoColor=white) `Bevy 0.20` `egui` `XPBD Physics` `DSL / IR`
