@@ -1,9 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 100" width="100%" role="img" aria-label="William Silva Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 105" width="100%" role="img" aria-label="William Silva Footer">
   <defs>
     <linearGradient id="footer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00bfbf" />
-      <stop offset="100%" stop-color="#0f172a" />
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="footer-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.4" />
     </linearGradient>
   </defs>
-  <path fill="url(#footer-grad)" d="M0,34 C140,8 290,54 427,28 C570,2 720,48 854,20 L854,100 L0,100 Z" />
+  <path fill="url(#footer-accent)" d="M0,22 C150,0 290,48 427,20 C570,-4 710,44 854,14 L854,105 L0,105 Z" />
+  <path fill="url(#footer-grad)" d="M0,36 C140,12 290,56 427,30 C570,6 720,50 854,24 L854,105 L0,105 Z" />
 </svg>

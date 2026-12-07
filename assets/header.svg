@@ -1,11 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 170" width="100%" role="img" aria-label="William Silva — Software Engineer • Systems, Backend &amp; Embedded">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 175" width="100%" role="img" aria-label="William Silva — Software Engineer • Systems, Backend &amp; Embedded">
   <defs>
-    <linearGradient id="header-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0f172a" />
-      <stop offset="100%" stop-color="#00bfbf" />
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <linearGradient id="wave-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45" />
     </linearGradient>
   </defs>
-  <path fill="url(#header-grad)" d="M0,0 L854,0 L854,126 C720,164 560,110 427,138 C280,168 130,118 0,146 Z" />
+  <path fill="url(#wave-accent)" d="M0,0 L854,0 L854,142 C700,174 560,120 427,148 C280,178 140,126 0,158 Z" />
+  <path fill="url(#bg-grad)" d="M0,0 L854,0 L854,126 C720,162 560,108 427,136 C280,166 130,116 0,144 Z" />
   <text x="427" y="68" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700">William Silva</text>
-  <text x="427" y="102" text-anchor="middle" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Software Engineer • Systems, Backend &amp; Embedded</text>
+  <text x="427" y="102" text-anchor="middle" fill="#f0f9ff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Software Engineer • Systems, Backend &amp; Embedded</text>
 </svg>
