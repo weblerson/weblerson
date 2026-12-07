@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="./assets/header.svg" alt="William Silva Header" />
+  <img width="100%" src="./assets/banner.svg" alt="William Silva Header" />
 </div>
 
 <div align="center">
