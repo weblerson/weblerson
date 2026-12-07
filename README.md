@@ -14,9 +14,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/bio-light.svg" />
-    <img width="100%" alt="Software Engineer from Brazil, currently at Eldorado Research Institute. Building end-to-end software — from native Rust systems and embedded firmware to APIs & AI." src="./assets/bio-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bio-en-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/bio-en-light.svg" />
+    <img width="100%" alt="Software Engineer from Brazil, currently at Eldorado Research Institute. Building end-to-end software — from native Rust systems and embedded firmware to APIs & AI." src="./assets/bio-en-light.svg" />
   </picture>
 </div>
 
@@ -40,9 +40,9 @@
 | **Data, AI & Infra** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) `Google ADK` `RAGFlow` |
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-projects-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/heading-projects-light.svg" />
-  <img width="100%" alt="// Featured Work" src="./assets/heading-projects-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/heading-work-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/heading-work-light.svg" />
+  <img width="100%" alt="// Featured Work" src="./assets/heading-work-light.svg" />
 </picture>
 
 ### Amigurumi Studio `Private`
